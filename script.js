@@ -172,27 +172,38 @@ showPage = function (pageId) {
 // MUSIC BUTTON
 // ==========================
 
+
 const musicBtn = document.getElementById("musicBtn");
 
 if (musicBtn && music) {
 
-musicBtn.onclick = function(){
+    musicBtn.addEventListener("click", function () {
 
-if(music.paused){
+        if (music.paused) {
+            music.play();
 
-music.play();
+            // Mobile icon ON
+            musicBtn.classList.remove("off");
 
-musicBtn.innerHTML="🔊 Music";
+            // Desktop text
+            if (window.innerWidth > 768) {
+                musicBtn.innerHTML = "🔊 Music";
+            }
 
-}else{
+        } else {
+            music.pause();
 
-music.pause();
+            // Mobile icon OFF
+            musicBtn.classList.add("off");
 
-musicBtn.innerHTML="🔇 Pause";
+            // Desktop text
+            if (window.innerWidth > 768) {
+                musicBtn.innerHTML = "🔇 Pause";
+            }
 
-}
+        }
 
-};
+    });
 
 }
 
