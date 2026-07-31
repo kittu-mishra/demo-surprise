@@ -765,29 +765,36 @@ backdrop-filter:blur(8px);
 
 }
 /* Mobile Only */
+/* Mobile Only */
+
 @media (max-width:768px){
 
-    #musicBtn{
-        position: fixed;
-        bottom: 15px;
-        right: 15px;
+#musicBtn{
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    width: 50px !important;
+    height: 50px !important;
+    border-radius: 50% !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0 !important;
+}
 
-        width: 50px !important;
-        height: 50px !important;
-        padding: 0 !important;
+/* Mobile Music ON */
+#musicBtn::before{
+    content: "🔊";
+    font-size: 22px;
+}
 
-        border-radius: 50% !important;
+/* Mobile Music OFF */
+#musicBtn.off::before{
+    content: "🔇";
+    font-size: 22px;
+}
 
-        display: flex;
-        justify-content: center;
-        align-items: center;
-
-        font-size: 0 !important; /* Text hide */
-        z-index: 9999;
-    }
-
-    #musicBtn::before{
-        content: "🔊";
+}
         font-size: 22px;
     }
 
