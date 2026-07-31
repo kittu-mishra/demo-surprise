@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Best Friend ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Hearts -->
+
+<div class="hearts">
+
+    <span>❤️</span>
+    <span>💖</span>
+    <span>💕</span>
+    <span>🌸</span>
+    <span>❤️</span>
+    <span>💖</span>
+    <span>💕</span>
+    <span>🌸</span>
+
+</div>
+
+<!-- Progress Bar -->
+
+<div class="progress-container">
+
+    <div class="progress-bar" id="progressBar"></div>
+
+</div>
+
+<!-- Background Music -->
+
+<audio id="bgMusic" loop>
+
+    <source src="music/song.mp3" type="audio/mpeg">
+
+</audio>
+
+<!-- Music Button -->
+
+<button id="musicBtn">
+
+🔊 Music
+
+</button>
+
+    <!-- ================= LOADING SCREEN ================= -->
+
+    <div id="loader">
+        <div class="heart-loader">❤️</div>
+        <h2>Loading Your Surprise...</h2>
+    </div>
+
+    <!-- ================= WELCOME ================= -->
+
+    <section class="page active" id="welcome">
+
+        <h1>❤️ For My Best Friend ❤️</h1>
+
+        <p>
+            A Small Surprise For My Best Friend ❤️
+        </p>
+
+        <button onclick="showPage('open')">
+            Start Surprise 💖
+        </button>
+
+    </section>
+
+    <!-- ================= OPEN SURPRISE ================= -->
+
+    <section class="page" id="open">
+
+        <h1>💖 Ready?</h1>
+
+        <button onclick="showPage('photo1')">
+            Open Surprise ❤️
+        </button>
+
+    </section>
+
+    <!-- ================= PHOTO 1 ================= -->
+
+    <section class="page" id="photo1">
+
+        <img src="images/photo1.jpg" alt="Photo 1">
+
+        <h2>📸 Beautiful Memory 📸</h2>
+
+        <p>
+            "Kitabon se zyada,
+             Teri yaadein yaad rehti hain. 🤍"
+
+            "Har safar khoobsurat ho jaata hai,
+            Jab yaadon mein tera saath ho. 🌸".
+        </p>
+
+        <button onclick="showPage('photo2')">
+            Next ➜
+        </button>
+
+    </section>
+
+    <!-- ================= PHOTO 2 ================= -->
+
+    <section class="page" id="photo2">
+
+        <img src="images/photo2.jpg" alt="Photo 2">
+
+        <h2>😊 Your Smile 😊</h2>
+
+        <p>
+            "Chehre par muskaan ho ya na ho,
+            Tu hamesha dil ke kareeb hai. ❤️"
+
+            "Khamosh tasveer bhi,
+            Teri kahani suna jaati hai. ✨"
+        </p>
+
+        <button onclick="showPage('photo3')">
+            Next ➜
+        </button>
+
+    </section>
+
+    <!-- ================= PHOTO 3 ================= -->
+
+    <section class="page" id="photo3">
+
+        <img src="images/photo3.jpg" alt="Photo 3">
+
+        <h2>✨ Wonderful Moments ✨</h2>
+
+        <p>
+            "Rang chahe kam ho tasveer mein,
+             Par teri ahmiyat kabhi kam nahi hoti. 🖤"
+
+             "Sada muskurana...
+             Kyunki ye muskaan bahut khaas hai. 🌙"
+        </p>
+
+        <button onclick="showPage('photo4')">
+            Next ➜
+        </button>
+
+    </section>
+
+    <!-- ================= PHOTO 4 ================= -->
+
+    <section class="page" id="photo4">
+
+        <img src="images/photo4.jpg" alt="Photo 4">
+
+        <h2>🌸 Best Friend 🌸</h2>
+
+        <p>
+            "Kinare badal jaate hain,
+             Par kuch log dil mein hamesha rehte hain. 🌊❤️"
+
+             "Jahan tu muskuraye,
+             Wahi meri duniya haseen lagti hai. 🌿"
+        </p>
+
+        <button onclick="showPage('letter')">
+            Final Surprise ➜
+        </button>
+
+    </section>
+
+    <!-- ================= SECRET LETTER ================= -->
+
+    <section class="page" id="letter">
+
+        <h1>💌 Secret Letter</h1>
+<div class="envelope" onclick="openLetter()">
+
+    💌
+
+    <p>Click to Open Letter</p>
+
+</div>
+
+
+<div class="letter" id="secretLetter">
+
+<p id="typingText"></p>
+
+</div>
+
+        <button onclick="showPage('final')">
+            ☛☛❤️💖☚☚
+        </button>
+
+    </section>
+
+    <!-- ================= FINAL PAGE ================= -->
+
+    <section class="page" id="final">
+
+        <footer>
+
+    <h2>
+    Made With My Best Friend ❤️
+</h2>
+
+<p>
+    Ye website specially tumhare liye banaya hai.
+</p>
+
+<h3>
+     Your Best Friend, Abhii ❤️
+</h3>
+
+</footer>
+
+        <h1>🎉 Thank You, Best Friend 🎉</h1>
+
+        <h2>❤️ You Are Truly Special ❤️</h2>
+
+        <p>
+            Wishing you endless happiness,
+            success,
+            and beautiful memories.
+
+            Thank you for always being there.
+
+            😊❤️
+        </p>
+
+        <button onclick="location.reload()">
+            🔄 Replay Surprise
+        </button>
+
+        <canvas id="confetti"></canvas>
+
+    </section>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
